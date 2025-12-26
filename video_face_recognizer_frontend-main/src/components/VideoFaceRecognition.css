@@ -1,0 +1,349 @@
+/* Page background */
+.vfr-page {
+  min-height: 100vh;
+  padding: 40px 16px;
+  background: radial-gradient(circle at top left, #e0f2fe, #eef2ff);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Center card */
+.vfr-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.vfr-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 32px 28px 36px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.15);
+}
+
+/* Header */
+.vfr-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.vfr-header h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.vfr-header p {
+  color: #64748b;
+  font-size: 0.98rem;
+}
+
+/* Alerts */
+.vfr-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.vfr-alert-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+/* Upload grid */
+.vfr-upload-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.vfr-upload-card {
+  border-radius: 14px;
+  border: 1px dashed #cbd5f5;
+  background: #f8fafc;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease,
+    transform 0.15s ease;
+}
+
+.vfr-upload-card:hover {
+  border-color: #2563eb;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.18);
+  transform: translateY(-1px);
+}
+
+/* Hide native file input */
+.vfr-hidden-input {
+  display: none;
+}
+
+/* Upload button */
+.vfr-upload-button {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 20px 16px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #1e293b;
+}
+
+.vfr-upload-button svg {
+  stroke: #2563eb;
+}
+
+.vfr-upload-text {
+  text-align: center;
+}
+
+.vfr-upload-title {
+  font-weight: 600;
+  font-size: 0.97rem;
+}
+
+.vfr-upload-subtitle {
+  margin-top: 3px;
+  font-size: 0.84rem;
+  color: #64748b;
+}
+
+/* Primary button */
+.vfr-primary-btn {
+  margin-top: 4px;
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    filter 0.15s ease;
+}
+
+.vfr-primary-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 36px rgba(37, 99, 235, 0.45);
+  filter: brightness(1.05);
+}
+
+.vfr-btn-disabled {
+  background: linear-gradient(135deg, #cbd5e1, #e2e8f0);
+  box-shadow: none;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Spinner */
+.vfr-spinner {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  border: 2px solid #e5e7eb;
+  border-top-color: #ffffff;
+  animation: vfr-spin 0.7s linear infinite;
+}
+
+@keyframes vfr-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Progress box */
+.vfr-progress {
+  margin-top: 16px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  text-align: center;
+  color: #1d4ed8;
+  font-size: 0.9rem;
+}
+
+/* Results section */
+.vfr-results-section {
+  margin-top: 24px;
+  display: grid;
+  gap: 18px;
+}
+
+@media (min-width: 900px) {
+  .vfr-results-section {
+    grid-template-columns: 1.5fr 1fr;
+  }
+}
+
+.vfr-results-card {
+  background: linear-gradient(135deg, #faf5ff, #fdf2ff);
+  border-radius: 16px;
+  padding: 18px 18px 20px;
+  border: 1px solid #e9d5ff;
+}
+
+.vfr-results-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.25rem;
+  margin-bottom: 14px;
+  color: #1f2933;
+}
+
+.vfr-icon-success {
+  stroke: #16a34a;
+}
+
+.vfr-icon-error {
+  stroke: #dc2626;
+}
+
+/* Metrics grid */
+.vfr-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.vfr-metric {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px 12px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+}
+
+.vfr-metric-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.vfr-metric-value {
+  margin-top: 3px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.vfr-text-blue {
+  color: #2563eb;
+}
+
+.vfr-text-green {
+  color: #16a34a;
+}
+
+.vfr-text-purple {
+  color: #7c3aed;
+}
+
+/* Verdict card */
+.vfr-verdict-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.07);
+}
+
+.vfr-verdict-card h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.vfr-verdict-yes {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.vfr-verdict-no {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+/* Embeddings card */
+.vfr-embeddings-card {
+  background: #f9fafb;
+  border-radius: 16px;
+  padding: 16px 16px 18px;
+  border: 1px solid #e5e7eb;
+}
+
+.vfr-embeddings-card h3 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.vfr-embeddings-box {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px 12px;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+.vfr-embeddings-text {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.75rem;
+  color: #374151;
+  word-break: break-all;
+}
+
+.vfr-embeddings-note {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+/* Pipeline card */
+.vfr-pipeline-card {
+  margin-top: 24px;
+  background: #f9fafb;
+  border-radius: 14px;
+  padding: 16px 18px 14px;
+  border: 1px solid #e5e7eb;
+}
+
+.vfr-pipeline-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.vfr-pipeline-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.vfr-pipeline-card li {
+  font-size: 0.88rem;
+  color: #4b5563;
+  margin-bottom: 4px;
+}
+
+.vfr-pipeline-card li span {
+  font-weight: 600;
+  color: #111827;
+}
